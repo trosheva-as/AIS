@@ -1,0 +1,6 @@
+[Unit]
+Description= Backup fo every 5 minutes
+
+[Service]
+Type=oneshot
+ExecStart=/home/student/AIS/LAB1/backupscript.sh /home/student/AIS/LAB1/testdir
