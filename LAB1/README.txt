@@ -17,4 +17,4 @@
 	После этого запускаем таймер sudo systemctl start backup5.timer
 	Для запуска службы прямо сейчас можно ввести sudo systemctl start backup5.service
 	После проверки работы автоматизации необходимо выключить автоматизацию sudo systemctl stop backup5.timer
-
+	В папке backup представлен для пример один из полученных архивов.
